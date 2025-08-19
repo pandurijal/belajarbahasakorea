@@ -1,0 +1,155 @@
+{
+  "judul": "Kosakata Bagian Tubuh",
+  "kata": [
+    {
+      "korea": "머리",
+      "arti": "kepala",
+      "audio": "/audio/meori.mp3",
+      "romaji": "meori"
+    },
+    {
+      "korea": "얼굴",
+      "arti": "wajah",
+      "audio": "/audio/eolgul.mp3",
+      "romaji": "eolgul"
+    },
+    {
+      "korea": "눈",
+      "arti": "mata",
+      "audio": "/audio/nun.mp3",
+      "romaji": "nun"
+    },
+    {
+      "korea": "코",
+      "arti": "hidung",
+      "audio": "/audio/ko.mp3",
+      "romaji": "ko"
+    },
+    {
+      "korea": "입",
+      "arti": "mulut",
+      "audio": "/audio/ip.mp3",
+      "romaji": "ip"
+    },
+    {
+      "korea": "귀",
+      "arti": "telinga",
+      "audio": "/audio/gwi.mp3",
+      "romaji": "gwi"
+    },
+    {
+      "korea": "이",
+      "arti": "gigi",
+      "audio": "/audio/i.mp3",
+      "romaji": "이"
+    },
+    {
+      "korea": "혀",
+      "arti": "lidah",
+      "audio": "/audio/hyeo.mp3",
+      "romaji": "hyeo"
+    },
+    {
+      "korea": "목",
+      "arti": "leher",
+      "audio": "/audio/mok.mp3",
+      "romaji": "mok"
+    },
+    {
+      "korea": "어깨",
+      "arti": "bahu",
+      "audio": "/audio/eokkae.mp3",
+      "romaji": "eokkae"
+    },
+    {
+      "korea": "팔",
+      "arti": "lengan",
+      "audio": "/audio/pal.mp3",
+      "romaji": "pal"
+    },
+    {
+      "korea": "손",
+      "arti": "tangan",
+      "audio": "/audio/son.mp3",
+      "romaji": "son"
+    },
+    {
+      "korea": "손가락",
+      "arti": "jari",
+      "audio": "/audio/songarak.mp3",
+      "romaji": "son-garak"
+    },
+    {
+      "korea": "가슴",
+      "arti": "dada",
+      "audio": "/audio/gaseum.mp3",
+      "romaji": "gaseum"
+    },
+    {
+      "korea": "등",
+      "arti": "punggung",
+      "audio": "/audio/deung.mp3",
+      "romaji": "deung"
+    },
+    {
+      "korea": "배",
+      "arti": "perut",
+      "audio": "/audio/bae.mp3",
+      "romaji": "bae"
+    },
+    {
+      "korea": "다리",
+      "arti": "kaki",
+      "audio": "/audio/dari.mp3",
+      "romaji": "dari"
+    },
+    {
+      "korea": "발",
+      "arti": "telapak kaki",
+      "audio": "/audio/bal.mp3",
+      "romaji": "bal"
+    },
+    {
+      "korea": "발가락",
+      "arti": "jari kaki",
+      "audio": "/audio/balgarak.mp3",
+      "romaji": "bal-garak"
+    },
+    {
+      "korea": "무릎",
+      "arti": "lutut",
+      "audio": "/audio/mureup.mp3",
+      "romaji": "mureup"
+    },
+    {
+      "korea": "허리",
+      "arti": "pinggang",
+      "audio": "/audio/heori.mp3",
+      "romaji": "heori"
+    },
+    {
+      "korea": "엉덩이",
+      "arti": "pantat",
+      "audio": "/audio/eongdeongi.mp3",
+      "romaji": "엉덩이"
+    },
+    {
+      "korea": "심장",
+      "arti": "jantung",
+      "audio": "/audio/simjang.mp3",
+      "romaji": "simjang"
+    },
+    {
+      "korea": "뇌",
+      "arti": "otak",
+      "audio": "/audio/noe.mp3",
+      "romaji": "noe"
+    },
+    {
+      "korea": "피",
+      "arti": "darah",
+      "audio": "/audio/pi.mp3",
+      "romaji": "피"
+    }
+  ]
+}

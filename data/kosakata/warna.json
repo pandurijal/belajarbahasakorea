@@ -1,0 +1,125 @@
+{
+  "judul": "Kosakata Warna",
+  "kata": [
+    {
+      "korea": "빨간색",
+      "arti": "merah",
+      "audio": "/audio/ppalgansaek.mp3",
+      "romaji": "ppalgansaek"
+    },
+    {
+      "korea": "파란색",
+      "arti": "biru",
+      "audio": "/audio/paransaek.mp3",
+      "romaji": "paransaek"
+    },
+    {
+      "korea": "노란색",
+      "arti": "kuning",
+      "audio": "/audio/noransaek.mp3",
+      "romaji": "noransaek"
+    },
+    {
+      "korea": "초록색",
+      "arti": "hijau",
+      "audio": "/audio/choroksaek.mp3",
+      "romaji": "choroksaek"
+    },
+    {
+      "korea": "검은색",
+      "arti": "hitam",
+      "audio": "/audio/geomeunsaek.mp3",
+      "romaji": "geomeunsaek"
+    },
+    {
+      "korea": "하얀색",
+      "arti": "putih",
+      "audio": "/audio/hayansaek.mp3",
+      "romaji": "하얀색"
+    },
+    {
+      "korea": "회색",
+      "arti": "abu-abu",
+      "audio": "/audio/hoesaek.mp3",
+      "romaji": "hoesaek"
+    },
+    {
+      "korea": "분홍색",
+      "arti": "pink",
+      "audio": "/audio/bunhongsaek.mp3",
+      "romaji": "bunhongsaek"
+    },
+    {
+      "korea": "보라색",
+      "arti": "ungu",
+      "audio": "/audio/borasaek.mp3",
+      "romaji": "borasaek"
+    },
+    {
+      "korea": "주황색",
+      "arti": "oranye",
+      "audio": "/audio/juhwangsaek.mp3",
+      "romaji": "juhwangsaek"
+    },
+    {
+      "korea": "갈색",
+      "arti": "coklat",
+      "audio": "/audio/galsaek.mp3",
+      "romaji": "galsaek"
+    },
+    {
+      "korea": "금색",
+      "arti": "emas",
+      "audio": "/audio/geumsaek.mp3",
+      "romaji": "geumsaek"
+    },
+    {
+      "korea": "은색",
+      "arti": "perak",
+      "audio": "/audio/eunsaek.mp3",
+      "romaji": "eunsaek"
+    },
+    {
+      "korea": "투명한",
+      "arti": "transparan",
+      "audio": "/audio/tumyeonghan.mp3",
+      "romaji": "tumyeonghan"
+    },
+    {
+      "korea": "어두운",
+      "arti": "gelap",
+      "audio": "/audio/eodun.mp3",
+      "romaji": "eoduun"
+    },
+    {
+      "korea": "밝은",
+      "arti": "terang",
+      "audio": "/audio/balgeun.mp3",
+      "romaji": "balgeun"
+    },
+    {
+      "korea": "연한",
+      "arti": "muda (warna)",
+      "audio": "/audio/yeonhan.mp3",
+      "romaji": "yeonhan"
+    },
+    {
+      "korea": "진한",
+      "arti": "tua (warna)",
+      "audio": "/audio/jinhan.mp3",
+      "romaji": "jinhan"
+    },
+    {
+      "korea": "무지개",
+      "arti": "pelangi",
+      "audio": "/audio/mujigae.mp3",
+      "romaji": "무지개"
+    },
+    {
+      "korea": "색깔",
+      "arti": "warna",
+      "audio": "/audio/saekkal.mp3",
+      "romaji": "saekgal"
+    }
+  ]
+}

@@ -1,0 +1,2202 @@
+[
+  {
+    "pertanyaan": "Apa arti dari '김밥'?",
+    "pilihan": [
+      "samgyeopsal",
+      "oranye",
+      "kimbap"
+    ],
+    "jawaban": "kimbap",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '라면'?",
+    "pilihan": [
+      "kimchi",
+      "ramen",
+      "sepatu formal"
+    ],
+    "jawaban": "ramen",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '밥'?",
+    "pilihan": [
+      "nasi",
+      "telur",
+      "pink"
+    ],
+    "jawaban": "nasi",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '김치'?",
+    "pilihan": [
+      "kimchi",
+      "ramen",
+      "kaki"
+    ],
+    "jawaban": "kimchi",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '불고기'?",
+    "pilihan": [
+      "cemilan",
+      "bulgogi",
+      "sandal"
+    ],
+    "jawaban": "bulgogi",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '떡볶이'?",
+    "pilihan": [
+      "tteokbokki",
+      "jeruk",
+      "seratus"
+    ],
+    "jawaban": "tteokbokki",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '비빔밥'?",
+    "pilihan": [
+      "bibimbap",
+      "jus",
+      "bosan"
+    ],
+    "jawaban": "bibimbap",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '냉면'?",
+    "pilihan": [
+      "naengmyeon",
+      "kimchi",
+      "sandal"
+    ],
+    "jawaban": "naengmyeon",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '삼겹살'?",
+    "pilihan": [
+      "kuda",
+      "buah",
+      "samgyeopsal"
+    ],
+    "jawaban": "samgyeopsal",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '치킨'?",
+    "pilihan": [
+      "ayam goreng",
+      "kentang",
+      "rok"
+    ],
+    "jawaban": "ayam goreng",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '물'?",
+    "pilihan": [
+      "air",
+      "pisang",
+      "hijau"
+    ],
+    "jawaban": "air",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '커피'?",
+    "pilihan": [
+      "tteokbokki",
+      "kopi",
+      "terang"
+    ],
+    "jawaban": "kopi",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '차'?",
+    "pilihan": [
+      "teh",
+      "naengmyeon",
+      "kemeja"
+    ],
+    "jawaban": "teh",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '맥주'?",
+    "pilihan": [
+      "empat (native)",
+      "daging",
+      "bir"
+    ],
+    "jawaban": "bir",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '소주'?",
+    "pilihan": [
+      "ramen",
+      "tua (warna)",
+      "soju"
+    ],
+    "jawaban": "soju",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '우유'?",
+    "pilihan": [
+      "susu",
+      "ayam goreng",
+      "anak perempuan"
+    ],
+    "jawaban": "susu",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '주스'?",
+    "pilihan": [
+      "jus",
+      "naengmyeon",
+      "pagi"
+    ],
+    "jawaban": "jus",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '빵'?",
+    "pilihan": [
+      "domba",
+      "bawang bombay",
+      "roti"
+    ],
+    "jawaban": "roti",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '케이크'?",
+    "pilihan": [
+      "kue",
+      "marah",
+      "anggur"
+    ],
+    "jawaban": "kue",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '과자'?",
+    "pilihan": [
+      "cemilan",
+      "cucu laki-laki",
+      "teh"
+    ],
+    "jawaban": "cemilan",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '아이스크림'?",
+    "pilihan": [
+      "Sabtu",
+      "es krim",
+      "ikan"
+    ],
+    "jawaban": "es krim",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '치즈'?",
+    "pilihan": [
+      "keju",
+      "apel",
+      "coklat"
+    ],
+    "jawaban": "keju",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '달걀'?",
+    "pilihan": [
+      "sweater",
+      "buah",
+      "telur"
+    ],
+    "jawaban": "telur",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '고기'?",
+    "pilihan": [
+      "ibu",
+      "apel",
+      "daging"
+    ],
+    "jawaban": "daging",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '생선'?",
+    "pilihan": [
+      "ikan",
+      "mie",
+      "kaki"
+    ],
+    "jawaban": "ikan",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '야채'?",
+    "pilihan": [
+      "sayuran",
+      "bir",
+      "hewan"
+    ],
+    "jawaban": "sayuran",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '과일'?",
+    "pilihan": [
+      "mulut",
+      "buah",
+      "kimbap"
+    ],
+    "jawaban": "buah",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '사과'?",
+    "pilihan": [
+      "apel",
+      "jaket",
+      "wortel"
+    ],
+    "jawaban": "apel",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '바나나'?",
+    "pilihan": [
+      "bulgogi",
+      "wajah",
+      "pisang"
+    ],
+    "jawaban": "pisang",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '오렌지'?",
+    "pilihan": [
+      "semangka",
+      "besok",
+      "jeruk"
+    ],
+    "jawaban": "jeruk",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '포도'?",
+    "pilihan": [
+      "anggur",
+      "pisang",
+      "sabuk"
+    ],
+    "jawaban": "anggur",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '딸기'?",
+    "pilihan": [
+      "dua (native)",
+      "daging",
+      "stroberi"
+    ],
+    "jawaban": "stroberi",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '수박'?",
+    "pilihan": [
+      "semangka",
+      "soju",
+      "anak laki-laki"
+    ],
+    "jawaban": "semangka",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '당근'?",
+    "pilihan": [
+      "wortel",
+      "tteokbokki",
+      "kaus kaki"
+    ],
+    "jawaban": "wortel",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '양파'?",
+    "pilihan": [
+      "bawang bombay",
+      "bir",
+      "merah"
+    ],
+    "jawaban": "bawang bombay",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '마늘'?",
+    "pilihan": [
+      "teh",
+      "bawang putih",
+      "berharap"
+    ],
+    "jawaban": "bawang putih",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '감자'?",
+    "pilihan": [
+      "semangka",
+      "kentang",
+      "pakaian dalam"
+    ],
+    "jawaban": "kentang",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '국'?",
+    "pilihan": [
+      "sup",
+      "jus",
+      "takut"
+    ],
+    "jawaban": "sup",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '면'?",
+    "pilihan": [
+      "Oktober",
+      "anggur",
+      "mie"
+    ],
+    "jawaban": "mie",
+    "kategori": "makanan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '기쁘다'?",
+    "pilihan": [
+      "senang",
+      "terharu",
+      "sweater"
+    ],
+    "jawaban": "senang",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '슬프다'?",
+    "pilihan": [
+      "sedih",
+      "bahagia",
+      "sepatu"
+    ],
+    "jawaban": "sedih",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '화나다'?",
+    "pilihan": [
+      "marah",
+      "kecewa",
+      "dua puluh (native)"
+    ],
+    "jawaban": "marah",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '무섭다'?",
+    "pilihan": [
+      "Februari",
+      "terkejut",
+      "takut"
+    ],
+    "jawaban": "takut",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '놀라다'?",
+    "pilihan": [
+      "sarung tangan",
+      "cemas",
+      "terkejut"
+    ],
+    "jawaban": "terkejut",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '사랑하다'?",
+    "pilihan": [
+      "Selasa",
+      "bosan",
+      "mencintai"
+    ],
+    "jawaban": "mencintai",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '걱정하다'?",
+    "pilihan": [
+      "khawatir",
+      "samgyeopsal",
+      "kecewa"
+    ],
+    "jawaban": "khawatir",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '부끄럽다'?",
+    "pilihan": [
+      "cemas",
+      "malu",
+      "abu-abu"
+    ],
+    "jawaban": "malu",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '피곤하다'?",
+    "pilihan": [
+      "lelah",
+      "cemas",
+      "roti"
+    ],
+    "jawaban": "lelah",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '행복하다'?",
+    "pilihan": [
+      "semut",
+      "stres",
+      "bahagia"
+    ],
+    "jawaban": "bahagia",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '화내다'?",
+    "pilihan": [
+      "depresi",
+      "jari kaki",
+      "marah"
+    ],
+    "jawaban": "marah",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '웃다'?",
+    "pilihan": [
+      "tertawa",
+      "kecewa",
+      "istri"
+    ],
+    "jawaban": "tertawa",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '울다'?",
+    "pilihan": [
+      "kaus kaki",
+      "berharap",
+      "menangis"
+    ],
+    "jawaban": "menangis",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '감동하다'?",
+    "pilihan": [
+      "terharu",
+      "mencintai",
+      "pinggang"
+    ],
+    "jawaban": "terharu",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '놀라다'?",
+    "pilihan": [
+      "nasi",
+      "membosankan",
+      "kaget"
+    ],
+    "jawaban": "kaget",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '실망하다'?",
+    "pilihan": [
+      "kecewa",
+      "stres",
+      "sarung tangan"
+    ],
+    "jawaban": "kecewa",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '기대하다'?",
+    "pilihan": [
+      "berharap",
+      "tertawa",
+      "Rabu"
+    ],
+    "jawaban": "berharap",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '질투하다'?",
+    "pilihan": [
+      "rok",
+      "bersemangat",
+      "cemburu"
+    ],
+    "jawaban": "cemburu",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '미안하다'?",
+    "pilihan": [
+      "minta maaf",
+      "tertawa",
+      "kaus kaki"
+    ],
+    "jawaban": "minta maaf",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '고맙다'?",
+    "pilihan": [
+      "berterima kasih",
+      "depresi",
+      "biru"
+    ],
+    "jawaban": "berterima kasih",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '외롭다'?",
+    "pilihan": [
+      "kesepian",
+      "mencintai",
+      "Rabu"
+    ],
+    "jawaban": "kesepian",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '심심하다'?",
+    "pilihan": [
+      "nenek",
+      "menyenangkan",
+      "bosan"
+    ],
+    "jawaban": "bosan",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '재미있다'?",
+    "pilihan": [
+      "menyenangkan",
+      "senang",
+      "besok"
+    ],
+    "jawaban": "menyenangkan",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '재미없다'?",
+    "pilihan": [
+      "membosankan",
+      "kecewa",
+      "ikan"
+    ],
+    "jawaban": "membosankan",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '신나다'?",
+    "pilihan": [
+      "leher",
+      "tertawa",
+      "bersemangat"
+    ],
+    "jawaban": "bersemangat",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '우울하다'?",
+    "pilihan": [
+      "marah",
+      "depresi",
+      "dua puluh (native)"
+    ],
+    "jawaban": "depresi",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '스트레스'?",
+    "pilihan": [
+      "orang tua",
+      "malu",
+      "stres"
+    ],
+    "jawaban": "stres",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '편안하다'?",
+    "pilihan": [
+      "keju",
+      "mencintai",
+      "nyaman"
+    ],
+    "jawaban": "nyaman",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '불안하다'?",
+    "pilihan": [
+      "kakak perempuan (untuk laki-laki)",
+      "marah",
+      "cemas"
+    ],
+    "jawaban": "cemas",
+    "kategori": "emosi",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '가족'?",
+    "pilihan": [
+      "keluarga",
+      "kakak laki-laki (untuk laki-laki)",
+      "satu (native)"
+    ],
+    "jawaban": "keluarga",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '아버지'?",
+    "pilihan": [
+      "sepuluh",
+      "istri",
+      "ayah"
+    ],
+    "jawaban": "ayah",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '어머니'?",
+    "pilihan": [
+      "kalung",
+      "anak laki-laki",
+      "ibu"
+    ],
+    "jawaban": "ibu",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '아들'?",
+    "pilihan": [
+      "anak laki-laki",
+      "kakak laki-laki (untuk perempuan)",
+      "pink"
+    ],
+    "jawaban": "anak laki-laki",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '딸'?",
+    "pilihan": [
+      "anak perempuan",
+      "kakak laki-laki (untuk laki-laki)",
+      "bawang putih"
+    ],
+    "jawaban": "anak perempuan",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '형'?",
+    "pilihan": [
+      "kakak laki-laki (untuk laki-laki)",
+      "keluarga",
+      "Januari"
+    ],
+    "jawaban": "kakak laki-laki (untuk laki-laki)",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '오빠'?",
+    "pilihan": [
+      "Sabtu",
+      "ayah",
+      "kakak laki-laki (untuk perempuan)"
+    ],
+    "jawaban": "kakak laki-laki (untuk perempuan)",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '누나'?",
+    "pilihan": [
+      "kakak perempuan (untuk laki-laki)",
+      "cucu perempuan",
+      "seratus"
+    ],
+    "jawaban": "kakak perempuan (untuk laki-laki)",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '언니'?",
+    "pilihan": [
+      "kambing",
+      "kakak perempuan (untuk perempuan)",
+      "kakak laki-laki (untuk laki-laki)"
+    ],
+    "jawaban": "kakak perempuan (untuk perempuan)",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '동생'?",
+    "pilihan": [
+      "coklat",
+      "istri",
+      "adik"
+    ],
+    "jawaban": "adik",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '할아버지'?",
+    "pilihan": [
+      "adik",
+      "rok",
+      "kakek"
+    ],
+    "jawaban": "kakek",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '할머니'?",
+    "pilihan": [
+      "kaki",
+      "kakak laki-laki (untuk laki-laki)",
+      "nenek"
+    ],
+    "jawaban": "nenek",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '삼촌'?",
+    "pilihan": [
+      "paman",
+      "ibu",
+      "marah"
+    ],
+    "jawaban": "paman",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '이모'?",
+    "pilihan": [
+      "bibi",
+      "kakak perempuan (untuk perempuan)",
+      "kelinci"
+    ],
+    "jawaban": "bibi",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '사촌'?",
+    "pilihan": [
+      "tikus",
+      "sepupu",
+      "kakak perempuan (untuk laki-laki)"
+    ],
+    "jawaban": "sepupu",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '남편'?",
+    "pilihan": [
+      "suami",
+      "orang tua",
+      "oranye"
+    ],
+    "jawaban": "suami",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '아내'?",
+    "pilihan": [
+      "kambing",
+      "istri",
+      "ibu"
+    ],
+    "jawaban": "istri",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '손자'?",
+    "pilihan": [
+      "cucu laki-laki",
+      "istri",
+      "daging"
+    ],
+    "jawaban": "cucu laki-laki",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '손녀'?",
+    "pilihan": [
+      "cemburu",
+      "anak perempuan",
+      "cucu perempuan"
+    ],
+    "jawaban": "cucu perempuan",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '부모님'?",
+    "pilihan": [
+      "orang tua",
+      "kakak laki-laki (untuk laki-laki)",
+      "muda (warna)"
+    ],
+    "jawaban": "orang tua",
+    "kategori": "keluarga",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '빨간색'?",
+    "pilihan": [
+      "seratus",
+      "transparan",
+      "merah"
+    ],
+    "jawaban": "merah",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '파란색'?",
+    "pilihan": [
+      "pelangi",
+      "biru",
+      "tikus"
+    ],
+    "jawaban": "biru",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '노란색'?",
+    "pilihan": [
+      "lelah",
+      "kuning",
+      "merah"
+    ],
+    "jawaban": "kuning",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '초록색'?",
+    "pilihan": [
+      "seribu",
+      "transparan",
+      "hijau"
+    ],
+    "jawaban": "hijau",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '검은색'?",
+    "pilihan": [
+      "tas",
+      "kuning",
+      "hitam"
+    ],
+    "jawaban": "hitam",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '하얀색'?",
+    "pilihan": [
+      "putih",
+      "muda (warna)",
+      "orang tua"
+    ],
+    "jawaban": "putih",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '회색'?",
+    "pilihan": [
+      "ikan",
+      "hijau",
+      "abu-abu"
+    ],
+    "jawaban": "abu-abu",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '분홍색'?",
+    "pilihan": [
+      "terang",
+      "pink",
+      "Kamis"
+    ],
+    "jawaban": "pink",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '보라색'?",
+    "pilihan": [
+      "ungu",
+      "emas",
+      "singa"
+    ],
+    "jawaban": "ungu",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '주황색'?",
+    "pilihan": [
+      "oranye",
+      "terang",
+      "bibimbap"
+    ],
+    "jawaban": "oranye",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '갈색'?",
+    "pilihan": [
+      "jari",
+      "hitam",
+      "coklat"
+    ],
+    "jawaban": "coklat",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '금색'?",
+    "pilihan": [
+      "emas",
+      "terang",
+      "terkejut"
+    ],
+    "jawaban": "emas",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '은색'?",
+    "pilihan": [
+      "perak",
+      "merah",
+      "pakaian dalam"
+    ],
+    "jawaban": "perak",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '투명한'?",
+    "pilihan": [
+      "babi",
+      "emas",
+      "transparan"
+    ],
+    "jawaban": "transparan",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '어두운'?",
+    "pilihan": [
+      "warna",
+      "gelap",
+      "samgyeopsal"
+    ],
+    "jawaban": "gelap",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '밝은'?",
+    "pilihan": [
+      "kuning",
+      "kaki",
+      "terang"
+    ],
+    "jawaban": "terang",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '연한'?",
+    "pilihan": [
+      "anak perempuan",
+      "coklat",
+      "muda (warna)"
+    ],
+    "jawaban": "muda (warna)",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '진한'?",
+    "pilihan": [
+      "lima (native)",
+      "pelangi",
+      "tua (warna)"
+    ],
+    "jawaban": "tua (warna)",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '무지개'?",
+    "pilihan": [
+      "pelangi",
+      "coklat",
+      "keluarga"
+    ],
+    "jawaban": "pelangi",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '색깔'?",
+    "pilihan": [
+      "warna",
+      "tertawa",
+      "terang"
+    ],
+    "jawaban": "warna",
+    "kategori": "warna",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '머리'?",
+    "pilihan": [
+      "kepala",
+      "bahu",
+      "sepuluh"
+    ],
+    "jawaban": "kepala",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '얼굴'?",
+    "pilihan": [
+      "wajah",
+      "jari",
+      "malam hari"
+    ],
+    "jawaban": "wajah",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '눈'?",
+    "pilihan": [
+      "mata",
+      "telapak kaki",
+      "kuning"
+    ],
+    "jawaban": "mata",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '코'?",
+    "pilihan": [
+      "mantel",
+      "darah",
+      "hidung"
+    ],
+    "jawaban": "hidung",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '입'?",
+    "pilihan": [
+      "mulut",
+      "sembilan (native)",
+      "lutut"
+    ],
+    "jawaban": "mulut",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '귀'?",
+    "pilihan": [
+      "telinga",
+      "jari",
+      "Desember"
+    ],
+    "jawaban": "telinga",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '이'?",
+    "pilihan": [
+      "mata",
+      "gigi",
+      "berharap"
+    ],
+    "jawaban": "gigi",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '혀'?",
+    "pilihan": [
+      "lidah",
+      "mulut",
+      "tteokbokki"
+    ],
+    "jawaban": "lidah",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '목'?",
+    "pilihan": [
+      "oranye",
+      "punggung",
+      "leher"
+    ],
+    "jawaban": "leher",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '어깨'?",
+    "pilihan": [
+      "seribu",
+      "tangan",
+      "bahu"
+    ],
+    "jawaban": "bahu",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '팔'?",
+    "pilihan": [
+      "lengan",
+      "otak",
+      "suami"
+    ],
+    "jawaban": "lengan",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '손'?",
+    "pilihan": [
+      "lengan",
+      "kambing",
+      "tangan"
+    ],
+    "jawaban": "tangan",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '손가락'?",
+    "pilihan": [
+      "mata",
+      "jari",
+      "sepupu"
+    ],
+    "jawaban": "jari",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '가슴'?",
+    "pilihan": [
+      "Januari",
+      "dada",
+      "jantung"
+    ],
+    "jawaban": "dada",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '등'?",
+    "pilihan": [
+      "sepupu",
+      "lidah",
+      "punggung"
+    ],
+    "jawaban": "punggung",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '배'?",
+    "pilihan": [
+      "perut",
+      "kaki",
+      "cincin"
+    ],
+    "jawaban": "perut",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '다리'?",
+    "pilihan": [
+      "pinggang",
+      "kaki",
+      "terang"
+    ],
+    "jawaban": "kaki",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '발'?",
+    "pilihan": [
+      "bosan",
+      "lengan",
+      "telapak kaki"
+    ],
+    "jawaban": "telapak kaki",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '발가락'?",
+    "pilihan": [
+      "jari kaki",
+      "lebah",
+      "pinggang"
+    ],
+    "jawaban": "jari kaki",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '무릎'?",
+    "pilihan": [
+      "lutut",
+      "dada",
+      "khawatir"
+    ],
+    "jawaban": "lutut",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '허리'?",
+    "pilihan": [
+      "pinggang",
+      "punggung",
+      "putih"
+    ],
+    "jawaban": "pinggang",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '엉덩이'?",
+    "pilihan": [
+      "pantat",
+      "pinggang",
+      "jeruk"
+    ],
+    "jawaban": "pantat",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '심장'?",
+    "pilihan": [
+      "jantung",
+      "gigi",
+      "putih"
+    ],
+    "jawaban": "jantung",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '뇌'?",
+    "pilihan": [
+      "otak",
+      "punggung",
+      "bahagia"
+    ],
+    "jawaban": "otak",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '피'?",
+    "pilihan": [
+      "jari",
+      "darah",
+      "satu (native)"
+    ],
+    "jawaban": "darah",
+    "kategori": "tubuh",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '동물'?",
+    "pilihan": [
+      "Agustus",
+      "ayam",
+      "hewan"
+    ],
+    "jawaban": "hewan",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '개'?",
+    "pilihan": [
+      "anjing",
+      "domba",
+      "sepatu"
+    ],
+    "jawaban": "anjing",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '고양이'?",
+    "pilihan": [
+      "kucing",
+      "burung",
+      "marah"
+    ],
+    "jawaban": "kucing",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '새'?",
+    "pilihan": [
+      "menangis",
+      "monyet",
+      "burung"
+    ],
+    "jawaban": "burung",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '물고기'?",
+    "pilihan": [
+      "ayah",
+      "sapi",
+      "ikan"
+    ],
+    "jawaban": "ikan",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '소'?",
+    "pilihan": [
+      "katak",
+      "sapi",
+      "soju"
+    ],
+    "jawaban": "sapi",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '돼지'?",
+    "pilihan": [
+      "singa",
+      "malu",
+      "babi"
+    ],
+    "jawaban": "babi",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '말'?",
+    "pilihan": [
+      "membosankan",
+      "kambing",
+      "kuda"
+    ],
+    "jawaban": "kuda",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '닭'?",
+    "pilihan": [
+      "ayam",
+      "babi",
+      "Minggu"
+    ],
+    "jawaban": "ayam",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '양'?",
+    "pilihan": [
+      "singa",
+      "bahu",
+      "domba"
+    ],
+    "jawaban": "domba",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '염소'?",
+    "pilihan": [
+      "kambing",
+      "laba-laba",
+      "pisang"
+    ],
+    "jawaban": "kambing",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '토끼'?",
+    "pilihan": [
+      "kelinci",
+      "ayam",
+      "rok"
+    ],
+    "jawaban": "kelinci",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '쥐'?",
+    "pilihan": [
+      "tikus",
+      "bibimbap",
+      "monyet"
+    ],
+    "jawaban": "tikus",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '사자'?",
+    "pilihan": [
+      "singa",
+      "kupu-kupu",
+      "Maret"
+    ],
+    "jawaban": "singa",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '호랑이'?",
+    "pilihan": [
+      "harimau",
+      "laba-laba",
+      "lelah"
+    ],
+    "jawaban": "harimau",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '곰'?",
+    "pilihan": [
+      "daging",
+      "ikan",
+      "beruang"
+    ],
+    "jawaban": "beruang",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '코끼리'?",
+    "pilihan": [
+      "gajah",
+      "ikan",
+      "sepuluh (native)"
+    ],
+    "jawaban": "gajah",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '원숭이'?",
+    "pilihan": [
+      "monyet",
+      "kuda",
+      "tas"
+    ],
+    "jawaban": "monyet",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '개구리'?",
+    "pilihan": [
+      "katak",
+      "tikus",
+      "kemeja"
+    ],
+    "jawaban": "katak",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '뱀'?",
+    "pilihan": [
+      "ular",
+      "gajah",
+      "empat"
+    ],
+    "jawaban": "ular",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '거북이'?",
+    "pilihan": [
+      "lebah",
+      "kura-kura",
+      "telinga"
+    ],
+    "jawaban": "kura-kura",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '나비'?",
+    "pilihan": [
+      "sepupu",
+      "domba",
+      "kupu-kupu"
+    ],
+    "jawaban": "kupu-kupu",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '벌'?",
+    "pilihan": [
+      "ikan",
+      "lebah",
+      "gigi"
+    ],
+    "jawaban": "lebah",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '개미'?",
+    "pilihan": [
+      "semut",
+      "ular",
+      "Selasa"
+    ],
+    "jawaban": "semut",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '거미'?",
+    "pilihan": [
+      "kupu-kupu",
+      "laba-laba",
+      "wortel"
+    ],
+    "jawaban": "laba-laba",
+    "kategori": "hewan",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '시간'?",
+    "pilihan": [
+      "anting",
+      "Selasa",
+      "waktu"
+    ],
+    "jawaban": "waktu",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '오늘'?",
+    "pilihan": [
+      "nol",
+      "Kamis",
+      "hari ini"
+    ],
+    "jawaban": "hari ini",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '어제'?",
+    "pilihan": [
+      "kemarin",
+      "dini hari",
+      "abu-abu"
+    ],
+    "jawaban": "kemarin",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '내일'?",
+    "pilihan": [
+      "Mei",
+      "besok",
+      "jari kaki"
+    ],
+    "jawaban": "besok",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '아침'?",
+    "pilihan": [
+      "Juni",
+      "pagi",
+      "berharap"
+    ],
+    "jawaban": "pagi",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '점심'?",
+    "pilihan": [
+      "siang",
+      "Jumat",
+      "sweater"
+    ],
+    "jawaban": "siang",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '저녁'?",
+    "pilihan": [
+      "marah",
+      "Februari",
+      "malam"
+    ],
+    "jawaban": "malam",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '밤'?",
+    "pilihan": [
+      "kelinci",
+      "malam hari",
+      "Juni"
+    ],
+    "jawaban": "malam hari",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '새벽'?",
+    "pilihan": [
+      "seratus",
+      "dini hari",
+      "hari ini"
+    ],
+    "jawaban": "dini hari",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '월요일'?",
+    "pilihan": [
+      "Senin",
+      "kemarin",
+      "merah"
+    ],
+    "jawaban": "Senin",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '화요일'?",
+    "pilihan": [
+      "Selasa",
+      "April",
+      "kelinci"
+    ],
+    "jawaban": "Selasa",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '수요일'?",
+    "pilihan": [
+      "Rabu",
+      "hari ini",
+      "ungu"
+    ],
+    "jawaban": "Rabu",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '목요일'?",
+    "pilihan": [
+      "Kamis",
+      "siang",
+      "muda (warna)"
+    ],
+    "jawaban": "Kamis",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '금요일'?",
+    "pilihan": [
+      "Jumat",
+      "waktu",
+      "dress"
+    ],
+    "jawaban": "Jumat",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '토요일'?",
+    "pilihan": [
+      "waktu",
+      "suami",
+      "Sabtu"
+    ],
+    "jawaban": "Sabtu",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '일요일'?",
+    "pilihan": [
+      "Minggu",
+      "November",
+      "emas"
+    ],
+    "jawaban": "Minggu",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '1월'?",
+    "pilihan": [
+      "perak",
+      "malam",
+      "Januari"
+    ],
+    "jawaban": "Januari",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '2월'?",
+    "pilihan": [
+      "anak perempuan",
+      "Oktober",
+      "Februari"
+    ],
+    "jawaban": "Februari",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '3월'?",
+    "pilihan": [
+      "sandal",
+      "Oktober",
+      "Maret"
+    ],
+    "jawaban": "Maret",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '4월'?",
+    "pilihan": [
+      "Februari",
+      "gigi",
+      "April"
+    ],
+    "jawaban": "April",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '5월'?",
+    "pilihan": [
+      "hari ini",
+      "senang",
+      "Mei"
+    ],
+    "jawaban": "Mei",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '6월'?",
+    "pilihan": [
+      "Sabtu",
+      "emas",
+      "Juni"
+    ],
+    "jawaban": "Juni",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '7월'?",
+    "pilihan": [
+      "kentang",
+      "Jumat",
+      "Juli"
+    ],
+    "jawaban": "Juli",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '8월'?",
+    "pilihan": [
+      "Agustus",
+      "dini hari",
+      "punggung"
+    ],
+    "jawaban": "Agustus",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '9월'?",
+    "pilihan": [
+      "tua (warna)",
+      "April",
+      "September"
+    ],
+    "jawaban": "September",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '10월'?",
+    "pilihan": [
+      "Oktober",
+      "Kamis",
+      "biru"
+    ],
+    "jawaban": "Oktober",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '11월'?",
+    "pilihan": [
+      "Jumat",
+      "November",
+      "sedih"
+    ],
+    "jawaban": "November",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '12월'?",
+    "pilihan": [
+      "Desember",
+      "siang",
+      "buah"
+    ],
+    "jawaban": "Desember",
+    "kategori": "waktu",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '영'?",
+    "pilihan": [
+      "adik",
+      "tujuh (native)",
+      "nol"
+    ],
+    "jawaban": "nol",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '일'?",
+    "pilihan": [
+      "dua (native)",
+      "satu",
+      "tas"
+    ],
+    "jawaban": "satu",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '이'?",
+    "pilihan": [
+      "delapan",
+      "dua",
+      "tteokbokki"
+    ],
+    "jawaban": "dua",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '삼'?",
+    "pilihan": [
+      "dua",
+      "anggur",
+      "tiga"
+    ],
+    "jawaban": "tiga",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '사'?",
+    "pilihan": [
+      "seribu",
+      "empat",
+      "keju"
+    ],
+    "jawaban": "empat",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '오'?",
+    "pilihan": [
+      "enam",
+      "Desember",
+      "lima"
+    ],
+    "jawaban": "lima",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '육'?",
+    "pilihan": [
+      "tiga (native)",
+      "enam",
+      "domba"
+    ],
+    "jawaban": "enam",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '칠'?",
+    "pilihan": [
+      "enam (native)",
+      "tujuh",
+      "anting"
+    ],
+    "jawaban": "tujuh",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '팔'?",
+    "pilihan": [
+      "delapan",
+      "enam (native)",
+      "anak perempuan"
+    ],
+    "jawaban": "delapan",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '구'?",
+    "pilihan": [
+      "tujuh",
+      "sembilan",
+      "putih"
+    ],
+    "jawaban": "sembilan",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '십'?",
+    "pilihan": [
+      "susu",
+      "empat (native)",
+      "sepuluh"
+    ],
+    "jawaban": "sepuluh",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '하나'?",
+    "pilihan": [
+      "satu (native)",
+      "satu",
+      "Agustus"
+    ],
+    "jawaban": "satu (native)",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '둘'?",
+    "pilihan": [
+      "dua (native)",
+      "tiga",
+      "terkejut"
+    ],
+    "jawaban": "dua (native)",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  },
+  {
+    "pertanyaan": "Apa arti dari '셋'?",
+    "pilihan": [
+      "Minggu",
+      "seribu",
+      "tiga (native)"
+    ],
+    "jawaban": "tiga (native)",
+    "kategori": "angka",
+    "tipe": "korean-to-indonesian"
+  }
+]

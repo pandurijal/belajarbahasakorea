@@ -1,0 +1,179 @@
+{
+  "judul": "Kosakata Emosi",
+  "kata": [
+    {
+      "korea": "기쁘다",
+      "arti": "senang",
+      "audio": "/audio/gippeuda.mp3",
+      "romaji": "gippeuda"
+    },
+    {
+      "korea": "슬프다",
+      "arti": "sedih",
+      "audio": "/audio/seulpeuda.mp3",
+      "romaji": "seulpeuda"
+    },
+    {
+      "korea": "화나다",
+      "arti": "marah",
+      "audio": "/audio/hwanada.mp3",
+      "romaji": "hwanada"
+    },
+    {
+      "korea": "무섭다",
+      "arti": "takut",
+      "audio": "/audio/museopda.mp3",
+      "romaji": "museopda"
+    },
+    {
+      "korea": "놀라다",
+      "arti": "terkejut",
+      "audio": "/audio/nollada.mp3",
+      "romaji": "nollada"
+    },
+    {
+      "korea": "사랑하다",
+      "arti": "mencintai",
+      "audio": "/audio/saranghada.mp3",
+      "romaji": "saranghada"
+    },
+    {
+      "korea": "걱정하다",
+      "arti": "khawatir",
+      "audio": "/audio/geokjeonghada.mp3",
+      "romaji": "geokjeonghada"
+    },
+    {
+      "korea": "부끄럽다",
+      "arti": "malu",
+      "audio": "/audio/bukkeureupda.mp3",
+      "romaji": "bukkeureupda"
+    },
+    {
+      "korea": "피곤하다",
+      "arti": "lelah",
+      "audio": "/audio/pigonhada.mp3",
+      "romaji": "pigonhada"
+    },
+    {
+      "korea": "행복하다",
+      "arti": "bahagia",
+      "audio": "/audio/haengbokhada.mp3",
+      "romaji": "haengbokhada"
+    },
+    {
+      "korea": "화내다",
+      "arti": "marah",
+      "audio": "/audio/hwanaeda.mp3",
+      "romaji": "hwanaeda"
+    },
+    {
+      "korea": "웃다",
+      "arti": "tertawa",
+      "audio": "/audio/utda.mp3",
+      "romaji": "utda"
+    },
+    {
+      "korea": "울다",
+      "arti": "menangis",
+      "audio": "/audio/ulda.mp3",
+      "romaji": "ulda"
+    },
+    {
+      "korea": "감동하다",
+      "arti": "terharu",
+      "audio": "/audio/gamdonghada.mp3",
+      "romaji": "gamdonghada"
+    },
+    {
+      "korea": "놀라다",
+      "arti": "kaget",
+      "audio": "/audio/nollada.mp3",
+      "romaji": "nollada"
+    },
+    {
+      "korea": "실망하다",
+      "arti": "kecewa",
+      "audio": "/audio/silmanghada.mp3",
+      "romaji": "silmanghada"
+    },
+    {
+      "korea": "기대하다",
+      "arti": "berharap",
+      "audio": "/audio/gidaehada.mp3",
+      "romaji": "gidaehada"
+    },
+    {
+      "korea": "질투하다",
+      "arti": "cemburu",
+      "audio": "/audio/jiltuhada.mp3",
+      "romaji": "jiltuhada"
+    },
+    {
+      "korea": "미안하다",
+      "arti": "minta maaf",
+      "audio": "/audio/mianhada.mp3",
+      "romaji": "mianhada"
+    },
+    {
+      "korea": "고맙다",
+      "arti": "berterima kasih",
+      "audio": "/audio/gomapda.mp3",
+      "romaji": "gomapda"
+    },
+    {
+      "korea": "외롭다",
+      "arti": "kesepian",
+      "audio": "/audio/oeropda.mp3",
+      "romaji": "oeropda"
+    },
+    {
+      "korea": "심심하다",
+      "arti": "bosan",
+      "audio": "/audio/simsimhada.mp3",
+      "romaji": "simsimhada"
+    },
+    {
+      "korea": "재미있다",
+      "arti": "menyenangkan",
+      "audio": "/audio/jaemiitda.mp3",
+      "romaji": "jaemiitda"
+    },
+    {
+      "korea": "재미없다",
+      "arti": "membosankan",
+      "audio": "/audio/jaemieopsda.mp3",
+      "romaji": "jaemieopsda"
+    },
+    {
+      "korea": "신나다",
+      "arti": "bersemangat",
+      "audio": "/audio/sinnada.mp3",
+      "romaji": "sinnada"
+    },
+    {
+      "korea": "우울하다",
+      "arti": "depresi",
+      "audio": "/audio/uulhada.mp3",
+      "romaji": "uulhada"
+    },
+    {
+      "korea": "스트레스",
+      "arti": "stres",
+      "audio": "/audio/seuteureseu.mp3",
+      "romaji": "seuteureseu"
+    },
+    {
+      "korea": "편안하다",
+      "arti": "nyaman",
+      "audio": "/audio/pyeonanhada.mp3",
+      "romaji": "pyeonanhada"
+    },
+    {
+      "korea": "불안하다",
+      "arti": "cemas",
+      "audio": "/audio/buranhada.mp3",
+      "romaji": "buranhada"
+    }
+  ]
+}

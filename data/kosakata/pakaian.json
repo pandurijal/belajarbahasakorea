@@ -1,0 +1,155 @@
+{
+  "judul": "Kosakata Pakaian",
+  "kata": [
+    {
+      "korea": "옷",
+      "arti": "pakaian",
+      "audio": "/audio/ot.mp3",
+      "romaji": "ot"
+    },
+    {
+      "korea": "셔츠",
+      "arti": "kemeja",
+      "audio": "/audio/syeocheu.mp3",
+      "romaji": "syeocheu"
+    },
+    {
+      "korea": "바지",
+      "arti": "celana",
+      "audio": "/audio/baji.mp3",
+      "romaji": "baji"
+    },
+    {
+      "korea": "치마",
+      "arti": "rok",
+      "audio": "/audio/chima.mp3",
+      "romaji": "chima"
+    },
+    {
+      "korea": "원피스",
+      "arti": "dress",
+      "audio": "/audio/wonpiseu.mp3",
+      "romaji": "원피스"
+    },
+    {
+      "korea": "자켓",
+      "arti": "jaket",
+      "audio": "/audio/jaket.mp3",
+      "romaji": "자켓"
+    },
+    {
+      "korea": "코트",
+      "arti": "mantel",
+      "audio": "/audio/koteu.mp3",
+      "romaji": "koteu"
+    },
+    {
+      "korea": "스웨터",
+      "arti": "sweater",
+      "audio": "/audio/seuweteo.mp3",
+      "romaji": "seuweteo"
+    },
+    {
+      "korea": "티셔츠",
+      "arti": "kaos",
+      "audio": "/audio/tisyeocheu.mp3",
+      "romaji": "tisyeocheu"
+    },
+    {
+      "korea": "속옷",
+      "arti": "pakaian dalam",
+      "audio": "/audio/sogot.mp3",
+      "romaji": "속옷"
+    },
+    {
+      "korea": "양말",
+      "arti": "kaus kaki",
+      "audio": "/audio/yangmal.mp3",
+      "romaji": "yangmal"
+    },
+    {
+      "korea": "신발",
+      "arti": "sepatu",
+      "audio": "/audio/sinbal.mp3",
+      "romaji": "sinbal"
+    },
+    {
+      "korea": "운동화",
+      "arti": "sepatu olahraga",
+      "audio": "/audio/undonghwa.mp3",
+      "romaji": "운동화"
+    },
+    {
+      "korea": "구두",
+      "arti": "sepatu formal",
+      "audio": "/audio/gudu.mp3",
+      "romaji": "구두"
+    },
+    {
+      "korea": "슬리퍼",
+      "arti": "sandal",
+      "audio": "/audio/seullipeo.mp3",
+      "romaji": "슬리퍼"
+    },
+    {
+      "korea": "모자",
+      "arti": "topi",
+      "audio": "/audio/moja.mp3",
+      "romaji": "moja"
+    },
+    {
+      "korea": "안경",
+      "arti": "kacamata",
+      "audio": "/audio/angyeong.mp3",
+      "romaji": "안경"
+    },
+    {
+      "korea": "시계",
+      "arti": "jam tangan",
+      "audio": "/audio/sigye.mp3",
+      "romaji": "sigye"
+    },
+    {
+      "korea": "목걸이",
+      "arti": "kalung",
+      "audio": "/audio/mokgeori.mp3",
+      "romaji": "mokgeori"
+    },
+    {
+      "korea": "반지",
+      "arti": "cincin",
+      "audio": "/audio/banji.mp3",
+      "romaji": "banji"
+    },
+    {
+      "korea": "귀걸이",
+      "arti": "anting",
+      "audio": "/audio/gwigeori.mp3",
+      "romaji": "gwigeori"
+    },
+    {
+      "korea": "가방",
+      "arti": "tas",
+      "audio": "/audio/gabang.mp3",
+      "romaji": "gabang"
+    },
+    {
+      "korea": "지갑",
+      "arti": "dompet",
+      "audio": "/audio/jigap.mp3",
+      "romaji": "jigap"
+    },
+    {
+      "korea": "허리띠",
+      "arti": "sabuk",
+      "audio": "/audio/heoritt.mp3",
+      "romaji": "허리띠"
+    },
+    {
+      "korea": "장갑",
+      "arti": "sarung tangan",
+      "audio": "/audio/janggap.mp3",
+      "romaji": "janggap"
+    }
+  ]
+}

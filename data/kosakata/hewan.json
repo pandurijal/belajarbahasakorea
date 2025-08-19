@@ -1,0 +1,155 @@
+{
+  "judul": "Kosakata Hewan",
+  "kata": [
+    {
+      "korea": "동물",
+      "arti": "hewan",
+      "audio": "/audio/dongmul.mp3",
+      "romaji": "dongmul"
+    },
+    {
+      "korea": "개",
+      "arti": "anjing",
+      "audio": "/audio/gae.mp3",
+      "romaji": "gae"
+    },
+    {
+      "korea": "고양이",
+      "arti": "kucing",
+      "audio": "/audio/goyangi.mp3",
+      "romaji": "goyangi"
+    },
+    {
+      "korea": "새",
+      "arti": "burung",
+      "audio": "/audio/sae.mp3",
+      "romaji": "sae"
+    },
+    {
+      "korea": "물고기",
+      "arti": "ikan",
+      "audio": "/audio/mulgogi.mp3",
+      "romaji": "mulgogi"
+    },
+    {
+      "korea": "소",
+      "arti": "sapi",
+      "audio": "/audio/so.mp3",
+      "romaji": "so"
+    },
+    {
+      "korea": "돼지",
+      "arti": "babi",
+      "audio": "/audio/dwaegi.mp3",
+      "romaji": "dwaeji"
+    },
+    {
+      "korea": "말",
+      "arti": "kuda",
+      "audio": "/audio/mal.mp3",
+      "romaji": "mal"
+    },
+    {
+      "korea": "닭",
+      "arti": "ayam",
+      "audio": "/audio/dak.mp3",
+      "romaji": "dak"
+    },
+    {
+      "korea": "양",
+      "arti": "domba",
+      "audio": "/audio/yang.mp3",
+      "romaji": "yang"
+    },
+    {
+      "korea": "염소",
+      "arti": "kambing",
+      "audio": "/audio/yeomso.mp3",
+      "romaji": "yeomso"
+    },
+    {
+      "korea": "토끼",
+      "arti": "kelinci",
+      "audio": "/audio/tokki.mp3",
+      "romaji": "tokki"
+    },
+    {
+      "korea": "쥐",
+      "arti": "tikus",
+      "audio": "/audio/jwi.mp3",
+      "romaji": "쥐"
+    },
+    {
+      "korea": "사자",
+      "arti": "singa",
+      "audio": "/audio/saja.mp3",
+      "romaji": "saja"
+    },
+    {
+      "korea": "호랑이",
+      "arti": "harimau",
+      "audio": "/audio/horangi.mp3",
+      "romaji": "horangi"
+    },
+    {
+      "korea": "곰",
+      "arti": "beruang",
+      "audio": "/audio/gom.mp3",
+      "romaji": "gom"
+    },
+    {
+      "korea": "코끼리",
+      "arti": "gajah",
+      "audio": "/audio/kokkiri.mp3",
+      "romaji": "kokkiri"
+    },
+    {
+      "korea": "원숭이",
+      "arti": "monyet",
+      "audio": "/audio/wonsungi.mp3",
+      "romaji": "wonsungi"
+    },
+    {
+      "korea": "개구리",
+      "arti": "katak",
+      "audio": "/audio/gaeguri.mp3",
+      "romaji": "gaeguri"
+    },
+    {
+      "korea": "뱀",
+      "arti": "ular",
+      "audio": "/audio/baem.mp3",
+      "romaji": "baem"
+    },
+    {
+      "korea": "거북이",
+      "arti": "kura-kura",
+      "audio": "/audio/geobuki.mp3",
+      "romaji": "geobuki"
+    },
+    {
+      "korea": "나비",
+      "arti": "kupu-kupu",
+      "audio": "/audio/nabi.mp3",
+      "romaji": "nabi"
+    },
+    {
+      "korea": "벌",
+      "arti": "lebah",
+      "audio": "/audio/beol.mp3",
+      "romaji": "beol"
+    },
+    {
+      "korea": "개미",
+      "arti": "semut",
+      "audio": "/audio/gaemi.mp3",
+      "romaji": "개미"
+    },
+    {
+      "korea": "거미",
+      "arti": "laba-laba",
+      "audio": "/audio/geomi.mp3",
+      "romaji": "geomi"
+    }
+  ]
+}

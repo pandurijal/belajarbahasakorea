@@ -1,0 +1,155 @@
+{
+  "judul": "Kosakata Angka",
+  "kata": [
+    {
+      "korea": "영",
+      "arti": "nol",
+      "audio": "/audio/yeong.mp3",
+      "romaji": "yeong"
+    },
+    {
+      "korea": "일",
+      "arti": "satu",
+      "audio": "/audio/il.mp3",
+      "romaji": "il"
+    },
+    {
+      "korea": "이",
+      "arti": "dua",
+      "audio": "/audio/i.mp3",
+      "romaji": "i"
+    },
+    {
+      "korea": "삼",
+      "arti": "tiga",
+      "audio": "/audio/sam.mp3",
+      "romaji": "sam"
+    },
+    {
+      "korea": "사",
+      "arti": "empat",
+      "audio": "/audio/sa.mp3",
+      "romaji": "sa"
+    },
+    {
+      "korea": "오",
+      "arti": "lima",
+      "audio": "/audio/o.mp3",
+      "romaji": "o"
+    },
+    {
+      "korea": "육",
+      "arti": "enam",
+      "audio": "/audio/yuk.mp3",
+      "romaji": "yuk"
+    },
+    {
+      "korea": "칠",
+      "arti": "tujuh",
+      "audio": "/audio/chil.mp3",
+      "romaji": "chil"
+    },
+    {
+      "korea": "팔",
+      "arti": "delapan",
+      "audio": "/audio/pal.mp3",
+      "romaji": "pal"
+    },
+    {
+      "korea": "구",
+      "arti": "sembilan",
+      "audio": "/audio/gu.mp3",
+      "romaji": "gu"
+    },
+    {
+      "korea": "십",
+      "arti": "sepuluh",
+      "audio": "/audio/sip.mp3",
+      "romaji": "sip"
+    },
+    {
+      "korea": "하나",
+      "arti": "satu (native)",
+      "audio": "/audio/hana.mp3",
+      "romaji": "하나"
+    },
+    {
+      "korea": "둘",
+      "arti": "dua (native)",
+      "audio": "/audio/dul.mp3",
+      "romaji": "둘"
+    },
+    {
+      "korea": "셋",
+      "arti": "tiga (native)",
+      "audio": "/audio/set.mp3",
+      "romaji": "셋"
+    },
+    {
+      "korea": "넷",
+      "arti": "empat (native)",
+      "audio": "/audio/net.mp3",
+      "romaji": "넷"
+    },
+    {
+      "korea": "다섯",
+      "arti": "lima (native)",
+      "audio": "/audio/daseot.mp3",
+      "romaji": "다섯"
+    },
+    {
+      "korea": "여섯",
+      "arti": "enam (native)",
+      "audio": "/audio/yeoseot.mp3",
+      "romaji": "여섯"
+    },
+    {
+      "korea": "일곱",
+      "arti": "tujuh (native)",
+      "audio": "/audio/ilgop.mp3",
+      "romaji": "일곱"
+    },
+    {
+      "korea": "여덟",
+      "arti": "delapan (native)",
+      "audio": "/audio/yeodeol.mp3",
+      "romaji": "여덟"
+    },
+    {
+      "korea": "아홉",
+      "arti": "sembilan (native)",
+      "audio": "/audio/ahop.mp3",
+      "romaji": "아홉"
+    },
+    {
+      "korea": "열",
+      "arti": "sepuluh (native)",
+      "audio": "/audio/yeol.mp3",
+      "romaji": "열"
+    },
+    {
+      "korea": "스무",
+      "arti": "dua puluh (native)",
+      "audio": "/audio/seumu.mp3",
+      "romaji": "스무"
+    },
+    {
+      "korea": "백",
+      "arti": "seratus",
+      "audio": "/audio/baek.mp3",
+      "romaji": "baek"
+    },
+    {
+      "korea": "천",
+      "arti": "seribu",
+      "audio": "/audio/cheon.mp3",
+      "romaji": "cheon"
+    },
+    {
+      "korea": "만",
+      "arti": "sepuluh ribu",
+      "audio": "/audio/man.mp3",
+      "romaji": "만"
+    }
+  ]
+}

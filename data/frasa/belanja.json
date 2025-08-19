@@ -1,0 +1,15 @@
+{
+  "judul": "Frasa Saat Belanja",
+  "frasa": [
+    { "korea": "얼마예요?", "arti": "Berapa harganya?", "romaji": "eolmayeyo", "audio": "/audio/eolmayeyo.mp3" },
+    { "korea": "감사합니다", "arti": "Terima kasih", "romaji": "gamsahamnida", "audio": "/audio/gamsahamnida.mp3" },
+    { "korea": "이거 주세요", "arti": "Tolong berikan ini", "romaji": "igeo-juseyo", "audio": "/audio/igeo-juseyo.mp3" },
+    { "korea": "할인해 주세요", "arti": "Tolong beri diskon", "romaji": "harinhae-juseyo", "audio": "/audio/harinhae-juseyo.mp3" },
+    { "korea": "카드로 계산할게요", "arti": "Saya bayar dengan kartu", "romaji": "kadeullo-gyesanhalgeyo", "audio": "/audio/kadeullo-gyesanhalgeyo.mp3" },
+    { "korea": "영수증 주세요", "arti": "Tolong berikan struk", "romaji": "yeongsujeung-juseyo", "audio": "/audio/yeongsujeung-juseyo.mp3" },
+    { "korea": "너무 비싸요", "arti": "Terlalu mahal", "romaji": "neomu-bissayo", "audio": "/audio/neomu-bissayo.mp3" },
+    { "korea": "좀 더 큰 사이즈 있어요?", "arti": "Ada ukuran yang lebih besar?", "romaji": "jom-deo-keun-saijeu-isseoyo", "audio": "/audio/jom-deo-keun-saijeu-isseoyo.mp3" },
+    { "korea": "포장해 주세요", "arti": "Tolong bungkus", "romaji": "pojanghae-juseyo", "audio": "/audio/pojanghae-juseyo.mp3" },
+    { "korea": "체크카드 되나요?", "arti": "Bisa pakai kartu debit?", "romaji": "chekeu-kadeu-doenayo", "audio": "/audio/chekeu-kadeu-doenayo.mp3" }
+  ]
+}

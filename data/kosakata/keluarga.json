@@ -1,0 +1,125 @@
+{
+  "judul": "Kosakata Keluarga",
+  "kata": [
+    {
+      "korea": "가족",
+      "arti": "keluarga",
+      "audio": "/audio/gajok.mp3",
+      "romaji": "gajok"
+    },
+    {
+      "korea": "아버지",
+      "arti": "ayah",
+      "audio": "/audio/abeoji.mp3",
+      "romaji": "abeoji"
+    },
+    {
+      "korea": "어머니",
+      "arti": "ibu",
+      "audio": "/audio/eomeoni.mp3",
+      "romaji": "eomeoni"
+    },
+    {
+      "korea": "아들",
+      "arti": "anak laki-laki",
+      "audio": "/audio/adeul.mp3",
+      "romaji": "adeul"
+    },
+    {
+      "korea": "딸",
+      "arti": "anak perempuan",
+      "audio": "/audio/ttal.mp3",
+      "romaji": "ttal"
+    },
+    {
+      "korea": "형",
+      "arti": "kakak laki-laki (untuk laki-laki)",
+      "audio": "/audio/hyeong.mp3",
+      "romaji": "hyeong"
+    },
+    {
+      "korea": "오빠",
+      "arti": "kakak laki-laki (untuk perempuan)",
+      "audio": "/audio/oppa.mp3",
+      "romaji": "oppa"
+    },
+    {
+      "korea": "누나",
+      "arti": "kakak perempuan (untuk laki-laki)",
+      "audio": "/audio/nuna.mp3",
+      "romaji": "nuna"
+    },
+    {
+      "korea": "언니",
+      "arti": "kakak perempuan (untuk perempuan)",
+      "audio": "/audio/eonni.mp3",
+      "romaji": "eonni"
+    },
+    {
+      "korea": "동생",
+      "arti": "adik",
+      "audio": "/audio/dongsaeng.mp3",
+      "romaji": "dongsaeng"
+    },
+    {
+      "korea": "할아버지",
+      "arti": "kakek",
+      "audio": "/audio/harabeoji.mp3",
+      "romaji": "harabeoji"
+    },
+    {
+      "korea": "할머니",
+      "arti": "nenek",
+      "audio": "/audio/halmeoni.mp3",
+      "romaji": "halmeoni"
+    },
+    {
+      "korea": "삼촌",
+      "arti": "paman",
+      "audio": "/audio/samchon.mp3",
+      "romaji": "samchon"
+    },
+    {
+      "korea": "이모",
+      "arti": "bibi",
+      "audio": "/audio/imo.mp3",
+      "romaji": "imo"
+    },
+    {
+      "korea": "사촌",
+      "arti": "sepupu",
+      "audio": "/audio/sachon.mp3",
+      "romaji": "sachon"
+    },
+    {
+      "korea": "남편",
+      "arti": "suami",
+      "audio": "/audio/nampyeon.mp3",
+      "romaji": "남편"
+    },
+    {
+      "korea": "아내",
+      "arti": "istri",
+      "audio": "/audio/anae.mp3",
+      "romaji": "아내"
+    },
+    {
+      "korea": "손자",
+      "arti": "cucu laki-laki",
+      "audio": "/audio/sonja.mp3",
+      "romaji": "손자"
+    },
+    {
+      "korea": "손녀",
+      "arti": "cucu perempuan",
+      "audio": "/audio/sonnyeo.mp3",
+      "romaji": "손녀"
+    },
+    {
+      "korea": "부모님",
+      "arti": "orang tua",
+      "audio": "/audio/bumonim.mp3",
+      "romaji": "부모님"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "judul": "Frasa Saat Perjalanan",
+  "frasa": [
+    { "korea": "실례합니다", "arti": "Permisi", "romaji": "sillyehamnida", "audio": "/audio/sillyehamnida.mp3" },
+    { "korea": "여기가 어디예요?", "arti": "Di mana ini?", "romaji": "yeogiga-eodiyeyo", "audio": "/audio/yeogiga-eodiyeyo.mp3" },
+    { "korea": "지하철역이 어디예요?", "arti": "Di mana stasiun subway?", "romaji": "jihacheol-yeogi-eodiyeyo", "audio": "/audio/jihacheol-yeogi-eodiyeyo.mp3" },
+    { "korea": "택시를 불러주세요", "arti": "Tolong panggil taksi", "romaji": "taeksireul-bulleo-juseyo", "audio": "/audio/taeksireul-bulleo-juseyo.mp3" },
+    { "korea": "공항에 가고 싶어요", "arti": "Saya ingin ke bandara", "romaji": "gonghange-gago-sipeoyo", "audio": "/audio/gonghange-gago-sipeoyo.mp3" },
+    { "korea": "얼마나 걸려요?", "arti": "Berapa lama?", "romaji": "eolmana-geollyeoyo", "audio": "/audio/eolmana-geollyeoyo.mp3" },
+    { "korea": "길을 잃었어요", "arti": "Saya tersesat", "romaji": "gireul-ireosseoyo", "audio": "/audio/gireul-ireosseoyo.mp3" },
+    { "korea": "도와주세요", "arti": "Tolong bantu saya", "romaji": "dowajuseyo", "audio": "/audio/dowajuseyo.mp3" },
+    { "korea": "여기서 내려주세요", "arti": "Tolong turunkan di sini", "romaji": "yeogiseo-naeryeo-juseyo", "audio": "/audio/yeogiseo-naeryeo-juseyo.mp3" },
+    { "korea": "버스 정류장이 어디예요?", "arti": "Di mana halte bus?", "romaji": "beoseu-jeonglyujangi-eodiyeyo", "audio": "/audio/beoseu-jeonglyujangi-eodiyeyo.mp3" }
+  ]
+}

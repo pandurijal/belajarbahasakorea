@@ -1,0 +1,173 @@
+{
+  "judul": "Kosakata Waktu",
+  "kata": [
+    {
+      "korea": "시간",
+      "arti": "waktu",
+      "audio": "/audio/sigan.mp3",
+      "romaji": "sigan"
+    },
+    {
+      "korea": "오늘",
+      "arti": "hari ini",
+      "audio": "/audio/oneul.mp3",
+      "romaji": "oneul"
+    },
+    {
+      "korea": "어제",
+      "arti": "kemarin",
+      "audio": "/audio/eoje.mp3",
+      "romaji": "eoje"
+    },
+    {
+      "korea": "내일",
+      "arti": "besok",
+      "audio": "/audio/naeil.mp3",
+      "romaji": "naeil"
+    },
+    {
+      "korea": "아침",
+      "arti": "pagi",
+      "audio": "/audio/achim.mp3",
+      "romaji": "achim"
+    },
+    {
+      "korea": "점심",
+      "arti": "siang",
+      "audio": "/audio/jeomsim.mp3",
+      "romaji": "jeomsim"
+    },
+    {
+      "korea": "저녁",
+      "arti": "malam",
+      "audio": "/audio/jeonyeok.mp3",
+      "romaji": "jeonyeok"
+    },
+    {
+      "korea": "밤",
+      "arti": "malam hari",
+      "audio": "/audio/bam.mp3",
+      "romaji": "bam"
+    },
+    {
+      "korea": "새벽",
+      "arti": "dini hari",
+      "audio": "/audio/saebyeok.mp3",
+      "romaji": "saebyeok"
+    },
+    {
+      "korea": "월요일",
+      "arti": "Senin",
+      "audio": "/audio/woryoil.mp3",
+      "romaji": "월요일"
+    },
+    {
+      "korea": "화요일",
+      "arti": "Selasa",
+      "audio": "/audio/hwayoil.mp3",
+      "romaji": "화요일"
+    },
+    {
+      "korea": "수요일",
+      "arti": "Rabu",
+      "audio": "/audio/suyoil.mp3",
+      "romaji": "수요일"
+    },
+    {
+      "korea": "목요일",
+      "arti": "Kamis",
+      "audio": "/audio/mogyoil.mp3",
+      "romaji": "목요일"
+    },
+    {
+      "korea": "금요일",
+      "arti": "Jumat",
+      "audio": "/audio/geumyoil.mp3",
+      "romaji": "금요일"
+    },
+    {
+      "korea": "토요일",
+      "arti": "Sabtu",
+      "audio": "/audio/toyoil.mp3",
+      "romaji": "토요일"
+    },
+    {
+      "korea": "일요일",
+      "arti": "Minggu",
+      "audio": "/audio/iryoil.mp3",
+      "romaji": "일요일"
+    },
+    {
+      "korea": "1월",
+      "arti": "Januari",
+      "audio": "/audio/irwol.mp3",
+      "romaji": "1월"
+    },
+    {
+      "korea": "2월",
+      "arti": "Februari",
+      "audio": "/audio/iwol.mp3",
+      "romaji": "2월"
+    },
+    {
+      "korea": "3월",
+      "arti": "Maret",
+      "audio": "/audio/samwol.mp3",
+      "romaji": "3월"
+    },
+    {
+      "korea": "4월",
+      "arti": "April",
+      "audio": "/audio/sawol.mp3",
+      "romaji": "4월"
+    },
+    {
+      "korea": "5월",
+      "arti": "Mei",
+      "audio": "/audio/owol.mp3",
+      "romaji": "5월"
+    },
+    {
+      "korea": "6월",
+      "arti": "Juni",
+      "audio": "/audio/yuwol.mp3",
+      "romaji": "6월"
+    },
+    {
+      "korea": "7월",
+      "arti": "Juli",
+      "audio": "/audio/chirwol.mp3",
+      "romaji": "7월"
+    },
+    {
+      "korea": "8월",
+      "arti": "Agustus",
+      "audio": "/audio/parwol.mp3",
+      "romaji": "8월"
+    },
+    {
+      "korea": "9월",
+      "arti": "September",
+      "audio": "/audio/guwol.mp3",
+      "romaji": "9월"
+    },
+    {
+      "korea": "10월",
+      "arti": "Oktober",
+      "audio": "/audio/siwol.mp3",
+      "romaji": "10월"
+    },
+    {
+      "korea": "11월",
+      "arti": "November",
+      "audio": "/audio/sibirwol.mp3",
+      "romaji": "11월"
+    },
+    {
+      "korea": "12월",
+      "arti": "Desember",
+      "audio": "/audio/sibiwol.mp3",
+      "romaji": "12월"
+    }
+  ]
+}

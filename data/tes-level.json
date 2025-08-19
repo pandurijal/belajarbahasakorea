@@ -1,0 +1,77 @@
+[
+  {
+    "pertanyaan": "Apa arti dari '안녕하세요'?",
+    "pilihan": ["Halo", "Terima kasih", "Sampai jumpa"],
+    "jawaban": "Halo"
+  },
+  {
+    "pertanyaan": "Apa arti dari '감사합니다'?",
+    "pilihan": ["Permisi", "Terima kasih", "Selamat tinggal"],
+    "jawaban": "Terima kasih"
+  },
+  {
+    "pertanyaan": "Apa arti dari '김밥'?",
+    "pilihan": ["Ramen", "Kimbap", "Kimchi"],
+    "jawaban": "Kimbap"
+  },
+  {
+    "pertanyaan": "Apa arti dari '얼마예요?'?",
+    "pilihan": ["Di mana?", "Berapa harganya?", "Kapan?"],
+    "jawaban": "Berapa harganya?"
+  },
+  {
+    "pertanyaan": "Apa arti dari '기쁘다'?",
+    "pilihan": ["Sedih", "Senang", "Marah"],
+    "jawaban": "Senang"
+  },
+  {
+    "pertanyaan": "Apa arti dari '실례합니다'?",
+    "pilihan": ["Permisi", "Selamat pagi", "Terima kasih"],
+    "jawaban": "Permisi"
+  },
+  {
+    "pertanyaan": "Apa arti dari '라면'?",
+    "pilihan": ["Nasi", "Ramen", "Kimchi"],
+    "jawaban": "Ramen"
+  },
+  {
+    "pertanyaan": "Apa arti dari '슬프다'?",
+    "pilihan": ["Senang", "Sedih", "Marah"],
+    "jawaban": "Sedih"
+  },
+  {
+    "pertanyaan": "Apa arti dari '도와주세요'?",
+    "pilihan": ["Sampai jumpa", "Tolong bantu saya", "Selamat pagi"],
+    "jawaban": "Tolong bantu saya"
+  },
+  {
+    "pertanyaan": "Apa arti dari '사랑하다'?",
+    "pilihan": ["Membenci", "Mencintai", "Meninggalkan"],
+    "jawaban": "Mencintai"
+  },
+  {
+    "pertanyaan": "Apa arti dari '여기가 어디예요?'?",
+    "pilihan": ["Siapa ini?", "Di mana ini?", "Kapan ini?"],
+    "jawaban": "Di mana ini?"
+  },
+  {
+    "pertanyaan": "Apa arti dari '행복하다'?",
+    "pilihan": ["Sedih", "Marah", "Bahagia"],
+    "jawaban": "Bahagia"
+  },
+  {
+    "pertanyaan": "Apa arti dari '이거 주세요'?",
+    "pilihan": ["Tolong berikan ini", "Sampai jumpa", "Selamat datang"],
+    "jawaban": "Tolong berikan ini"
+  },
+  {
+    "pertanyaan": "Apa arti dari '화나다'?",
+    "pilihan": ["Senang", "Sedih", "Marah"],
+    "jawaban": "Marah"
+  },
+  {
+    "pertanyaan": "Apa arti dari '공항에 가고 싶어요'?",
+    "pilihan": ["Saya ingin ke bandara", "Saya ingin makan", "Saya ingin tidur"],
+    "jawaban": "Saya ingin ke bandara"
+  }
+]

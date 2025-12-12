@@ -35,6 +35,13 @@ export default function App({ Component, pageProps }: AppProps) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="keywords" content="belajar korea, bahasa korea, kosakata korea, frasa korea, hangul" />
         <link rel="icon" href="/favicon.ico" />
+        {process.env.NODE_ENV === 'production' && (
+          <script
+            defer
+            src="https://umami-pr.up.railway.app/script.js"
+            data-website-id="0381b1b1-d3d2-4e9c-8b52-1ab45fb2160e"
+          />
+        )}
       </Head>
       
       <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
